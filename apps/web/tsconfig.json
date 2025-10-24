@@ -11,7 +11,9 @@
       }
     ],
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "@pm0/ui": ["packages/ui/src"],
+      "@pm0/tokens": ["packages/tokens/src"]
     }
   },
   "include": [

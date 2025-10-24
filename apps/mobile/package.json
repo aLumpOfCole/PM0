@@ -13,6 +13,8 @@
     "build": "echo \\ Skipping build for mobile\\"
   },
   "dependencies": {
+    "@pm0/ui": "workspace:*",
+    "@pm0/tokens": "workspace:*",
     "expo": "~54.0.18",
     "expo-status-bar": "~3.0.8",
     "nativewind": "^4.2.1",

@@ -10,8 +10,11 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
+    "@pm0/tokens": "workspace:*",
+    "@pm0/ui": "workspace:*",
     "react": "19.2.0",
     "react-dom": "19.2.0",
+    "react-native-web": "^0.19.12",
     "next": "16.0.0"
   },
   "devDependencies": {

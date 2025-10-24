@@ -1,0 +1,16 @@
+:root {
+  --color-bg: #FFFFFF;
+  --color-fg: #111827;
+  --color-muted: #6B7280;
+  --color-brand: #2563EB;
+  --color-danger: #DC2626;
+}
+
+:root[data-theme="dark"] {
+  --color-bg: #0B0F13;
+  --color-fg: #F3F4F6;
+  --color-muted: #9CA3AF;
+  --color-brand: #3B82F6;
+  --color-danger: #F87171;
+}
+

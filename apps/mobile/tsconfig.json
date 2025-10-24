@@ -1,6 +1,7 @@
 {
-  "extends": "expo/tsconfig.base",
+  "extends": "../../tsconfig.base.json",
   "compilerOptions": {
-    "strict": true
-  }
+    "types": ["expo", "nativewind/types"]
+  },
+  "include": ["**/*.ts", "**/*.tsx"]
 }

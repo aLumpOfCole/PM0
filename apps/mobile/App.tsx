@@ -1,13 +1,12 @@
 import { StatusBar } from 'expo-status-bar';
-import { Text, View } from 'react-native';
+import { Screen, Text, Button } from '@pm0/ui';
 
 export default function App() {
   return (
-    <View className="flex-1 items-center justify-center bg-white dark:bg-black">
-      <Text className="text-lg text-zinc-800 dark:text-zinc-100">
-        NativeWind is wired up. Edit App.tsx to start!
-      </Text>
+    <Screen>
+      <Text className="text-lg">Shared UI primitives are working on mobile.</Text>
+      <Button title="Tap me" onPress={() => {}} intent="primary" />
       <StatusBar style="auto" />
-    </View>
+    </Screen>
   );
 }

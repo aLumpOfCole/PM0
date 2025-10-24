@@ -6,6 +6,13 @@ Monorepo using pnpm + Turborepo with two apps:
 
 This repo uses pnpm + Turborepo. PR #1 bootstrapped the workspace and added the Expo app. PR #2 adds the Next.js web app and CI.
 
+## Phase 1 — Styling & DX baseline
+Completed with tokens + shared UI + theming:
+- `packages/tokens`: design tokens (colors, radii, space, fontSizes) with light/dark and `css/variables.css` for web.
+- `packages/ui`: cross-platform primitives (`Screen`, `Text`, `Button`) consuming tokens, working on web (react-native-web) and mobile (Expo/NativeWind).
+- Web imports `@pm0/tokens/css/variables.css` and demonstrates theme toggle via `data-theme`.
+- Mobile uses the same primitives; NativeWind remains configured.
+
 ## Requirements
 - Node.js 18+ (recommended 20 LTS)
 - pnpm 8+
@@ -47,4 +54,4 @@ Per app examples:
 - Web: `apps/web/.env.example`
 
 ## CI
-GitHub Actions runs lint + typecheck on pull requests with pnpm and Turbo caching.
+GitHub Actions runs lint + typecheck and builds the web app on pull requests with pnpm and Turbo caching.

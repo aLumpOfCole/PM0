@@ -1,5 +1,10 @@
 {
   "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@pm0/tokens": ["packages/tokens/src"],
+      "@pm0/ui": ["packages/ui/src"]
+    },
     "target": "ES2020",
     "lib": ["ES2020", "DOM"],
     "module": "ESNext",
@@ -16,4 +21,3 @@
     "forceConsistentCasingInFileNames": true
   }
 }
-
