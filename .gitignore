@@ -1,0 +1,39 @@
+# Node / pnpm
+node_modules/
+.pnpm-store/
+.pnp.*
+pnpm-lock.yaml
+
+# Turbo
+.turbo/
+
+# TypeScript
+*.tsbuildinfo
+
+# Env
+.env
+.env.local
+.env*.local
+
+# Expo / React Native
+.expo/
+.expo-shared/
+web-build/
+android/
+ios/
+dist/
+
+# Next.js
+.next/
+out/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+

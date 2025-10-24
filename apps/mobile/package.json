@@ -1,0 +1,28 @@
+{
+  "name": "mobile",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "dev": "expo start",
+    "typecheck": "pnpm -w exec tsc -p apps/mobile/tsconfig.json --noEmit",
+    "lint": "pnpm -w exec eslint apps/mobile --ext .ts,.tsx",
+    "build": "echo \\ Skipping build for mobile\\"
+  },
+  "dependencies": {
+    "expo": "~54.0.18",
+    "expo-status-bar": "~3.0.8",
+    "nativewind": "^4.2.1",
+    "react": "19.1.0",
+    "react-native": "0.81.5"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "expo-doctor": "^1.17.11",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}
